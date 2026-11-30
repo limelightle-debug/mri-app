@@ -165,7 +165,10 @@ def cboe_live(symbol):
         return None
     dt = dt.astimezone(NY) if dt.tzinfo else dt.replace(tzinfo=NY)
     day = ymd(dt)
-    regular_close = dt.hour * 60 + dt.minute >= 16 * 60
+    # the regular close: 16:00, or 13:00 on an early-close day (the day after Thanksgiving, Christmas Eve), when the
+    # quote stays on 13:15 until the next session
+    from mkt_calendar import early_closes
+    regular_close = dt.hour * 60 + dt.minute >= (13 * 60 if dt.date() in early_closes(dt.year) else 16 * 60)
     if regular_close and session_day(fetched) > day:
         # after the close: a moving price belongs to the next session, and so does any price during
         # VIX's overnight session (20:15 ET Sun-Thu to 9:30 ET), even before it first moves
