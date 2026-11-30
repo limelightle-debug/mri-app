@@ -283,9 +283,46 @@ def main():
     print(json.dumps(res, indent=1))
 
 
+def anchor_from_last(now=None):
+    """When the closing quotes cannot be computed (after an early close Cboe's delayed chain loses its bids, as on
+    2026-11-27), the day's last estimate from shortly before the options close stands in as the anchor, so the next
+    session still gets its SKEW estimate instead of carrying the official close."""
+    now = now or datetime.now(NY)
+    d = now.date()
+    if not is_trading_day(d) or now.hour * 60 + now.minute < options_close_minutes(d):
+        return False
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+        qt = datetime.fromisoformat(prev["quoteTime"]).astimezone(NY)
+    except (OSError, ValueError, KeyError):
+        return False
+    key = d.strftime("%Y%m%d")
+    close = options_close_minutes(d)
+    if key in prev.get("anchors", {}) or prev.get("skew") is None or qt.date() != d \
+            or not close - ANCHOR_LAST_MIN <= qt.hour * 60 + qt.minute < close:
+        return False
+    prev.setdefault("anchors", {})[key] = round(prev["skew"], 3)
+    if prev.get("forwards"):
+        prev.setdefault("anchorsF", {})[key] = prev["forwards"]
+    if prev.get("vix"):
+        prev.setdefault("anchorsV", {})[key] = round(prev["vix"], 4)
+    prev["anchorFromLast"] = {**prev.get("anchorFromLast", {}), key: prev["quoteTime"]}
+    OUT.write_text(json.dumps(prev, indent=1) + "\n", encoding="utf-8")
+    return True
+
+
+# how close to the options close the last estimate must be to stand in as the day's anchor (minutes)
+ANCHOR_LAST_MIN = 30
+
+
 if __name__ == "__main__":
     try:
         main()
     except Exception as e:  # noqa: BLE001
         print(f"error: {type(e).__name__}: {e}", file=sys.stderr)
+        try:
+            if anchor_from_last():
+                print("anchor taken from the last estimate before the close", file=sys.stderr)
+        except Exception as e2:  # noqa: BLE001
+            print(f"anchor_from_last: {type(e2).__name__}: {e2}", file=sys.stderr)
         sys.exit(1)
