@@ -1,5 +1,5 @@
-2026-11-30T17:08:09Z 12:08 ET mode=open run=46469819711
-updated: 4290 days 20091102..20261130, MRI 0.3882 (VIX 22.99 SKEW 147.6 CAPE 38.019)
-breadth: 193 up / 309 down, sum 0.54%, top [['GOOGL', 'Alphabet', 5.91, 11.16, 0.1529]]
+2026-11-30T17:38:41Z 12:38 ET mode=open run=46475575324
+updated: 4290 days 20091102..20261130, MRI 0.4049 (VIX 22.33 SKEW 148.0 CAPE 38.138)
+breadth: 188 up / 313 down, sum 0.553%, top [['GOOGL', 'Alphabet', 5.95, 11.23, 0.154]]
 repo: rp/repo/all/results/search.json?startDate=2024-10-31&endDate=2026-11-30 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-10-31&endDate=2026-11-30
 repo: rp/repo/propositions/search.json?startDate=2024-10-31 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-10-31
