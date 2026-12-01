@@ -1,4 +1,4 @@
-2026-12-01T22:08:15Z 17:08 ET mode=open run=46756472161
+2026-12-01T22:27:59Z 17:27 ET mode=closed run=46759972481
 error: RuntimeError: no expiries around 30 days (found [('2026-12-31T16:00:00-05:00', 'SPXW')])
 skew_calc failed (1)
 no change
