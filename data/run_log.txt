@@ -1,8 +1,8 @@
-2026-12-01T21:08:46Z 16:08 ET mode=open run=46745554023
+2026-12-01T21:37:51Z 16:37 ET mode=open run=46750947720
 error: RuntimeError: no expiries around 30 days (found [('2026-12-31T16:00:00-05:00', 'SPXW')])
 skew_calc failed (1)
-updated: 4291 days 20091102..20261201, MRI 0.4968 (VIX 19.35 SKEW 152.1 CAPE 38.286)
-breadth: 256 up / 247 down, sum 0.788%, top [['NVDA', 'NVIDIA', 2.79, 11.85, 0.1613]]
+updated: 4291 days 20091102..20261201, MRI 0.4977 (VIX 19.26 SKEW 152.1 CAPE 38.262)
+breadth: 256 up / 247 down, sum 0.783%, top [['NVDA', 'NVIDIA', 2.7, 11.49, 0.1564]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
@@ -13,7 +13,6 @@ no curve data
 update_curve failed (1)
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
-claims (DOL): claims: no rows
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
