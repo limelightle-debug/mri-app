@@ -1,5 +1,5 @@
-2026-12-01T08:37:54Z 03:37 ET mode=pre run=46608688194
-updated: 4291 days 20091102..20261201, MRI 0.4088 (VIX 21.33 SKEW 147.38 CAPE 38.072)
+2026-12-01T09:09:03Z 04:09 ET mode=pre run=46613592116
+updated: 4291 days 20091102..20261201, MRI 0.4199 (VIX 21.34 SKEW 148.43 CAPE 38.085)
 no change
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
