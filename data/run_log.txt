@@ -1,8 +1,9 @@
-2026-12-01T03:22:48Z 22:22 ET mode=night run=46568061140
-updated: 4290 days 20091102..20261130, MRI 0.4091 (VIX 21.96 SKEW 148.46 CAPE 37.955)
-no change
+2026-12-01T08:08:48Z 03:08 ET mode=pre run=46604276987
+updated: 4291 days 20091102..20261201, MRI 0.4067 (VIX 21.482 SKEW 147.45 CAPE 38.058)
+breadth: 0 up / 0 down, sum 0.0%, top []
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
+claims (DOL): 502 Server Error: Bad Gateway for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
