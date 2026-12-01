@@ -1,6 +1,6 @@
-2026-12-01T19:38:12Z 14:38 ET mode=open run=46728525591
-updated: 4291 days 20091102..20261201, MRI 0.4819 (VIX 19.4 SKEW 150.64 CAPE 38.282)
-breadth: 239 up / 263 down, sum 0.78%, top [['NVDA', 'NVIDIA', 2.9, 12.32, 0.1678]]
+2026-12-01T20:08:36Z 15:08 ET mode=open run=46734298098
+updated: 4291 days 20091102..20261201, MRI 0.5020 (VIX 19.32 SKEW 152.65 CAPE 38.274)
+breadth: 251 up / 252 down, sum 0.821%, top [['NVDA', 'NVIDIA', 3.07, 13.05, 0.1777]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
