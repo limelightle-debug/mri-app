@@ -1,6 +1,8 @@
-2026-12-01T20:38:22Z 15:38 ET mode=open run=46739886398
-updated: 4291 days 20091102..20261201, MRI 0.4974 (VIX 19.3 SKEW 152.1 CAPE 38.275)
-breadth: 254 up / 249 down, sum 0.884%, top [['NVDA', 'NVIDIA', 3.3, 14.02, 0.1909]]
+2026-12-01T21:08:46Z 16:08 ET mode=open run=46745554023
+error: RuntimeError: no expiries around 30 days (found [('2026-12-31T16:00:00-05:00', 'SPXW')])
+skew_calc failed (1)
+updated: 4291 days 20091102..20261201, MRI 0.4968 (VIX 19.35 SKEW 152.1 CAPE 38.286)
+breadth: 256 up / 247 down, sum 0.788%, top [['NVDA', 'NVIDIA', 2.79, 11.85, 0.1613]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
@@ -11,6 +13,7 @@ no curve data
 update_curve failed (1)
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
+claims (DOL): claims: no rows
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
@@ -21,6 +24,3 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
-treasury n 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
-treasury r 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
