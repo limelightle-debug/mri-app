@@ -1,6 +1,6 @@
-2026-12-01T17:37:58Z 12:37 ET mode=open run=46705352206
-updated: 4291 days 20091102..20261201, MRI 0.4463 (VIX 19.98 SKEW 148.43 CAPE 38.192)
-breadth: 273 up / 229 down, sum 0.702%, top [['NVDA', 'NVIDIA', 2.92, 12.43, 0.1693]]
+2026-12-01T18:08:21Z 13:08 ET mode=open run=46711201626
+updated: 4291 days 20091102..20261201, MRI 0.4620 (VIX 19.6 SKEW 149.06 CAPE 38.266)
+breadth: 271 up / 232 down, sum 0.765%, top [['NVDA', 'NVIDIA', 2.69, 11.46, 0.156]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
@@ -21,6 +21,3 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
-treasury n 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
-treasury r 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
