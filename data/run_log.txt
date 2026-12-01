@@ -1,6 +1,6 @@
-2026-12-01T14:37:55Z 09:37 ET mode=open run=46669576917
-updated: 4291 days 20091102..20261201, MRI 0.4150 (VIX 21.07 SKEW 147.49 CAPE 38.1)
-breadth: 262 up / 238 down, sum 0.255%, top [['NVDA', 'NVIDIA', 2.65, 11.19, 0.1534]]
+2026-12-01T15:07:53Z 10:07 ET mode=open run=46675378190
+updated: 4291 days 20091102..20261201, MRI 0.4507 (VIX 20.27 SKEW 149.43 CAPE 38.173)
+breadth: 244 up / 255 down, sum 0.48%, top [['NVDA', 'NVIDIA', 3.41, 14.5, 0.1974]]
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
 Traceback (most recent call last):
@@ -13,4 +13,3 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
