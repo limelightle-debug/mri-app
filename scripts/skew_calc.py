@@ -28,7 +28,9 @@ CHAIN = "https://cdn.cboe.com/api/global/delayed_quotes/options/_SPX.json"
 SKEW_Q = "https://cdn.cboe.com/api/global/delayed_quotes/quotes/_SKEW.json"
 RATE = 0.04  # risk-free rate; its effect on SKEW is small
 SYM = re.compile(r"^(SPXW?)(\d{6})([CP])(\d{8})$")
-MIN_DAYS, MAX_DAYS = 23, 37
+# 38, not 37: around holidays the next week-end expiry can sit just past 37 days (on 2026-12-01 after 16:00 the
+# near term was Dec 31 and the next, Jan 8, was 37.3 days out), and without it no next term is found
+MIN_DAYS, MAX_DAYS = 23, 38
 # a snapshot is sane when its SKEW is within SANE_SKEW points of the last close-time value (SKEW's largest daily move
 # since 1990 is 24.8; broken snapshots were 55 off) and its VIX is at least SANE_VIX of the close-time value (VIX's
 # lowest low against the previous close is 0.59, 2020-03-24; broken snapshots were 0.65 with SKEW far off)
