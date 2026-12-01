@@ -1,9 +1,8 @@
-2026-12-01T08:08:48Z 03:08 ET mode=pre run=46604276987
-updated: 4291 days 20091102..20261201, MRI 0.4067 (VIX 21.482 SKEW 147.45 CAPE 38.058)
-breadth: 0 up / 0 down, sum 0.0%, top []
+2026-12-01T08:37:54Z 03:37 ET mode=pre run=46608688194
+updated: 4291 days 20091102..20261201, MRI 0.4088 (VIX 21.33 SKEW 147.38 CAPE 38.072)
+no change
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
-claims (DOL): 502 Server Error: Bad Gateway for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
@@ -14,4 +13,3 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
