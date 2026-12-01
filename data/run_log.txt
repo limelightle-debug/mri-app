@@ -1,8 +1,9 @@
-2026-12-01T11:05:39Z 06:05 ET mode=pre run=46633053594
-updated: 4291 days 20091102..20261201, MRI 0.4434 (VIX 20.8 SKEW 149.72 CAPE 38.138)
+2026-12-01T11:08:12Z 06:08 ET mode=pre run=46633460096
+updated: 4291 days 20091102..20261201, MRI 0.4430 (VIX 20.78 SKEW 149.65 CAPE 38.138)
 no change
 repo: rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-01&endDate=2026-12-01
 repo: rp/repo/propositions/search.json?startDate=2024-11-01 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-01
+claims (DOL): claims: no rows
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
