@@ -1,5 +1,5 @@
-2026-12-02T09:37:19Z 04:37 ET mode=pre run=46852798483
-updated: 4292 days 20091102..20261202, MRI 0.4874 (VIX 19.68 SKEW 152.22 CAPE 38.153)
+2026-12-02T10:07:14Z 05:07 ET mode=pre run=46857874960
+updated: 4292 days 20091102..20261202, MRI 0.4819 (VIX 19.8 SKEW 151.86 CAPE 38.153)
 no change
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
