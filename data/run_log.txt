@@ -1,6 +1,6 @@
-2026-12-02T18:37:18Z 13:37 ET mode=open run=46942272763
-updated: 4292 days 20091102..20261202, MRI 0.5405 (VIX 18.37 SKEW 154.67 CAPE 38.353)
-breadth: 362 up / 138 down, sum 0.122%, top [['LLY', 'Eli Lilly', 2.28, 2.97, 0.0402]]
+2026-12-02T19:07:29Z 14:07 ET mode=open run=46947565427
+updated: 4292 days 20091102..20261202, MRI 0.5317 (VIX 18.56 SKEW 154.21 CAPE 38.318)
+breadth: 349 up / 150 down, sum 0.213%, top [['LLY', 'Eli Lilly', 2.41, 3.15, 0.0426]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
@@ -11,6 +11,7 @@ no curve data
 update_curve failed (1)
 repo: rp/repo/all/results/search.json?startDate=2024-11-02&endDate=2026-12-02 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-02&endDate=2026-12-02
 repo: rp/repo/propositions/search.json?startDate=2024-11-02 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-02
+claims (DOL): claims: no rows
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
