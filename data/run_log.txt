@@ -1,5 +1,5 @@
-2026-12-02T11:07:16Z 06:07 ET mode=pre run=46867991684
-updated: 4292 days 20091102..20261202, MRI 0.4841 (VIX 19.78 SKEW 151.95 CAPE 38.184)
+2026-12-02T11:37:13Z 06:37 ET mode=pre run=46872974528
+updated: 4292 days 20091102..20261202, MRI 0.4869 (VIX 19.69 SKEW 152.01 CAPE 38.204)
 no change
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
@@ -11,7 +11,6 @@ no curve data
 update_curve failed (1)
 repo: rp/repo/all/results/search.json?startDate=2024-11-02&endDate=2026-12-02 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-02&endDate=2026-12-02
 repo: rp/repo/propositions/search.json?startDate=2024-11-02 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-02
-claims (DOL): claims: no rows
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
@@ -22,3 +21,6 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
+treasury n 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+treasury r 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
