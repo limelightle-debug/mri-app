@@ -1,6 +1,6 @@
-2026-12-03T17:07:15Z 12:07 ET mode=open run=47158656260
-updated: 4293 days 20091102..20261203, MRI 0.4964 (VIX 18.58 SKEW 150.48 CAPE 38.283)
-breadth: 190 up / 312 down, sum 0.125%, top [['MU', 'Micron Technology', 6.64, 6.36, 0.086]]
+2026-12-03T17:37:13Z 12:37 ET mode=open run=47164436454
+updated: 4293 days 20091102..20261203, MRI 0.5060 (VIX 18.546 SKEW 151.4 CAPE 38.287)
+breadth: 198 up / 303 down, sum 0.16%, top [['MU', 'Micron Technology', 7.17, 6.87, 0.0928]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
