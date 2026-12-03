@@ -1,5 +1,5 @@
-2026-12-03T11:07:14Z 06:07 ET mode=pre run=47092768374
-updated: 4293 days 20091102..20261203, MRI 0.4521 (VIX 20.13 SKEW 149.85 CAPE 38.009)
+2026-12-03T11:37:26Z 06:37 ET mode=pre run=47097655305
+updated: 4293 days 20091102..20261203, MRI 0.4469 (VIX 20.35 SKEW 149.82 CAPE 37.976)
 no change
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
@@ -21,3 +21,6 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
+treasury n 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+treasury r 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
