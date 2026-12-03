@@ -1,6 +1,6 @@
-2026-12-03T18:07:16Z 13:07 ET mode=open run=47170121514
-updated: 4293 days 20091102..20261203, MRI 0.5271 (VIX 18.16 SKEW 152.69 CAPE 38.329)
-breadth: 216 up / 283 down, sum 0.169%, top [['PANW', 'Palo Alto Networks', 16.46, 6.19, 0.0836]]
+2026-12-03T18:37:12Z 13:37 ET mode=open run=47175819014
+updated: 4293 days 20091102..20261203, MRI 0.5124 (VIX 18.73 SKEW 152.68 CAPE 38.235)
+breadth: 217 up / 284 down, sum -0.073%, top [['PANW', 'Palo Alto Networks', 15.5, 5.83, 0.0787]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
