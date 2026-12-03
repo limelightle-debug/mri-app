@@ -1,6 +1,6 @@
-2026-12-03T18:37:12Z 13:37 ET mode=open run=47175819014
-updated: 4293 days 20091102..20261203, MRI 0.5124 (VIX 18.73 SKEW 152.68 CAPE 38.235)
-breadth: 217 up / 284 down, sum -0.073%, top [['PANW', 'Palo Alto Networks', 15.5, 5.83, 0.0787]]
+2026-12-03T19:07:12Z 14:07 ET mode=open run=47181409285
+updated: 4293 days 20091102..20261203, MRI 0.5222 (VIX 19.06 SKEW 154.65 CAPE 38.213)
+breadth: 221 up / 277 down, sum 0.009%, top [['PANW', 'Palo Alto Networks', 16.38, 6.16, 0.0832]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
@@ -21,3 +21,6 @@ Traceback (most recent call last):
     raise ValueError("no month without a meeting before the next one")
 ValueError: no month without a meeting before the next one
 update_fedwatch failed (1)
+treasury n 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
+treasury r 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
