@@ -1,5 +1,5 @@
-2026-12-03T09:37:14Z 04:37 ET mode=pre run=47077801408
-updated: 4293 days 20091102..20261203, MRI 0.4901 (VIX 19.11 SKEW 151.54 CAPE 38.095)
+2026-12-03T10:07:14Z 05:07 ET mode=pre run=47082828809
+updated: 4293 days 20091102..20261203, MRI 0.4751 (VIX 19.45 SKEW 150.98 CAPE 37.992)
 no change
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
@@ -9,6 +9,7 @@ no change
 2026: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv
 no curve data
 update_curve failed (1)
+fed: HTTPSConnectionPool(host='www.federalreserve.gov', port=443): Read timed out.
 repo: rp/repo/all/results/search.json?startDate=2024-11-03&endDate=2026-12-03 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-03&endDate=2026-12-03
 repo: rp/repo/propositions/search.json?startDate=2024-11-03 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-03
 Traceback (most recent call last):
