@@ -1,4 +1,4 @@
-2026-12-03T21:43:07Z 16:43 ET mode=open run=47209578523
+2026-12-03T22:07:16Z 17:07 ET mode=open run=47213947364
 updated: 4293 days 20091102..20261203, MRI 0.5381 (VIX 18.46 SKEW 154.92 CAPE 38.272)
 no change
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
