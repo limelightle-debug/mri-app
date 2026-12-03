@@ -1,6 +1,6 @@
-2026-12-03T19:37:13Z 14:37 ET mode=open run=47186972174
-updated: 4293 days 20091102..20261203, MRI 0.5294 (VIX 18.67 SKEW 154.49 CAPE 38.242)
-breadth: 216 up / 283 down, sum -0.072%, top [['PANW', 'Palo Alto Networks', 15.93, 5.99, 0.0809]]
+2026-12-03T20:07:15Z 15:07 ET mode=open run=47192442082
+updated: 4293 days 20091102..20261203, MRI 0.5265 (VIX 19.05 SKEW 155.29 CAPE 38.181)
+breadth: 223 up / 276 down, sum -0.103%, top [['PANW', 'Palo Alto Networks', 15.44, 5.81, 0.0784]]
 2021: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_yield_curve&field_tdr_date_value=2021&page&_format=csv
 2022: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_yield_curve&field_tdr_date_value=2022&page&_format=csv
 2023: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_yield_curve&field_tdr_date_value=2023&page&_format=csv
@@ -11,7 +11,6 @@ no curve data
 update_curve failed (1)
 repo: rp/repo/all/results/search.json?startDate=2024-11-03&endDate=2026-12-03 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-03&endDate=2026-12-03
 repo: rp/repo/propositions/search.json?startDate=2024-11-03 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-03
-claims (DOL): claims: no rows
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 122, in <module>
     main()
