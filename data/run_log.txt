@@ -1,7 +1,5 @@
-2026-12-04T05:41:42Z 00:41 ET mode=night run=47275731071
+2026-12-04T06:57:36Z 01:57 ET mode=night run=47285362759
 updated: 4293 days 20091102..20261203, MRI 0.5393 (VIX 18.46 SKEW 155.07 CAPE 38.272)
-breadth: 26 up / 0 down, sum 0.016%, top [['BAC', 'Bank of America', 0.68, 0.25, 0.0034]]
+no change
 repo: rp/repo/all/results/search.json?startDate=2024-11-04&endDate=2026-12-04 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-04&endDate=2026-12-04
 repo: rp/repo/propositions/search.json?startDate=2024-11-04 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-04
-claims (DOL): claims: no rows
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
