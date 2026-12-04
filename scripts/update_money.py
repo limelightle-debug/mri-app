@@ -34,6 +34,8 @@ from pathlib import Path
 
 import requests
 
+import treasury
+
 OUT = Path(__file__).resolve().parent.parent / "data" / "money.json"
 SPX = Path(__file__).resolve().parent.parent / "data" / "spx_daily.json"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -62,16 +64,9 @@ def fnum(v):
 
 # ---------- Treasury curves ----------
 def treas_year(y, kind):
-    t = "daily_treasury_yield_curve" if kind == "n" else "daily_treasury_real_yield_curve"
-    r = requests.get(TREAS.format(y=y, t=t), headers={"User-Agent": UA}, timeout=60)
-    r.raise_for_status()
     cols = {"n": [("2 Yr", "n2"), ("10 Yr", "n10"), ("30 Yr", "n30")],
             "r": [("5 YR", "r5"), ("10 YR", "r10"), ("30 YR", "r30")]}[kind]
-    out = {}
-    for row in csv.DictReader(io.StringIO(r.text)):
-        d = datetime.strptime(row["Date"], "%m/%d/%Y").strftime("%Y%m%d")
-        out[d] = {k: fnum(row.get(c)) for c, k in cols}
-    return out
+    return {d.strftime("%Y%m%d"): {k: row.get(c) for c, k in cols} for d, row in treasury.year(y, kind).items()}
 
 
 def real_part(old, today):

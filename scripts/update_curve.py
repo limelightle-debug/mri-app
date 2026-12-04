@@ -19,6 +19,8 @@ from pathlib import Path
 
 import requests
 
+import treasury
+
 OUT = Path(__file__).resolve().parent.parent / "data" / "curve.json"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -33,30 +35,16 @@ TENORS = [("1 Mo", "1M", 1 / 12), ("3 Mo", "3M", .25), ("6 Mo", "6M", .5), ("1 Y
 
 
 def year_rows(y):
-    r = requests.get(URL.format(y=y), headers={"User-Agent": UA}, timeout=60)
-    r.raise_for_status()
     out = {}
-    for row in csv.DictReader(io.StringIO(r.text)):
-        d = datetime.strptime(row["Date"], "%m/%d/%Y").date()
-        vals = {}
-        for col, k, _ in TENORS:
-            v = (row.get(col) or "").strip()
-            if v and v.upper() != "N/A":
-                vals[k] = float(v)
+    for d, row in treasury.year(y, "n").items():
+        vals = {k: row[col] for col, k, _ in TENORS if row.get(col) is not None}
         if "2Y" in vals and "10Y" in vals:
             out[d] = vals
     return out
 
 
 def real10(y):
-    r = requests.get(REAL_URL.format(y=y), headers={"User-Agent": UA}, timeout=60)
-    r.raise_for_status()
-    out = {}
-    for row in csv.DictReader(io.StringIO(r.text)):
-        v = (row.get("10 YR") or "").strip()
-        if v and v.upper() != "N/A":
-            out[datetime.strptime(row["Date"], "%m/%d/%Y").date()] = float(v)
-    return out
+    return {d: row["10 YR"] for d, row in treasury.year(y, "r").items() if row.get("10 YR") is not None}
 
 
 def with_m3(series, keys):
