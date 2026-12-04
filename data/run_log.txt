@@ -1,5 +1,5 @@
-2026-12-04T15:37:26Z 10:37 ET mode=open run=47366796983
-updated: 4294 days 20091102..20261204, MRI 0.4756 (VIX 20.73 SKEW 154.04 CAPE 37.854)
-breadth: 333 up / 167 down, sum -1.151%, top [['LLY', 'Eli Lilly', 1.71, 2.24, 0.0303]]
+2026-12-04T15:46:40Z 10:46 ET mode=open run=47368525915
+updated: 4294 days 20091102..20261204, MRI 0.4672 (VIX 21.09 SKEW 153.93 CAPE 37.806)
+breadth: 337 up / 165 down, sum -1.204%, top [['LLY', 'Eli Lilly', 2.23, 2.92, 0.0394]]
 repo: rp/repo/all/results/search.json?startDate=2024-11-04&endDate=2026-12-04 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-04&endDate=2026-12-04
 repo: rp/repo/propositions/search.json?startDate=2024-11-04 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-04
