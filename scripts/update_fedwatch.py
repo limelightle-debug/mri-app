@@ -6,7 +6,8 @@ contracts by month) and the current target range from the New York Fed (EFFR). F
   - the rate after the meeting (in effect from the day after the decision) is the next month's implied rate when no
     meeting falls in that month; otherwise it is solved from the meeting month's average, given the rate before:
     avg = before * d1/N + after * (N - d1)/N, with d1 the days up to and including the decision day;
-  - the rate before is the previous meeting's rate after (the first meeting: the month before's implied rate).
+  - the rate before is the previous meeting's rate after (the first meeting: the month before's implied rate, or
+    today's effective fed funds rate once that month's contract has expired).
 The expected number of 25bp moves since now, (after - now) / 0.25, is split between the two ranges around it (the
 "aggregated" view). A snapshot per day is kept for the trend.
 """
@@ -52,7 +53,7 @@ def target():
     return float(x["targetRateFrom"]), float(x["targetRateTo"]), float(x["percentRate"]), x["effectiveDate"]
 
 
-def compute(F, lo, hi):
+def compute(F, lo, hi, effr=None):
     meet = {}
     for s in FOMC:
         d = date.fromisoformat(s)
@@ -66,6 +67,10 @@ def compute(F, lo, hi):
         return None
     first = (upcoming[0].year, upcoming[0].month)
     now = rate(prev(first)) if prev(first) not in meet and rate(prev(first)) is not None else None
+    if now is None and effr is not None:
+        # the month before the next meeting has no quote (its contract has expired, as in a meeting month like
+        # December once November's contract is gone): the rate in effect now is the effective fed funds rate
+        now = effr
     if now is None:
         raise ValueError("no month without a meeting before the next one")
     before, rows = now, []
@@ -93,7 +98,7 @@ def main():
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     F = futures()
     lo, hi, effr, effr_day = target()
-    res = compute(F, lo, hi)
+    res = compute(F, lo, hi, effr)
     if not res:
         sys.exit("no upcoming meetings in the schedule")
     out = {"target": [lo, hi], "effr": effr, "effrDate": effr_day,
