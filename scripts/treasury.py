@@ -93,8 +93,8 @@ def year(y, kind):
         try:
             out = fn(y, kind)
             if out:
-                if name != "csv":
-                    print(f"treasury {kind} {y}: from {name}", file=sys.stderr)
+                if y == date.today().year:
+                    print(f"treasury {kind} {y}: {name}, last {max(out)}", file=sys.stderr)
                 return out
             errs.append(f"{name}: empty")
         except Exception as e:  # noqa: BLE001
