@@ -1,4 +1,4 @@
-2026-12-05T03:12:34Z 22:12 ET mode=closed run=47471931883
+2026-12-05T03:44:20Z 22:44 ET mode=closed run=47474880780
 no change
 no change
 treasury n 2026: csv, last 2026-12-03
