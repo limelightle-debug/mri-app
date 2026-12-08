@@ -1,6 +1,6 @@
-2026-12-08T09:37:13Z 04:37 ET mode=pre run=48031246307
-updated: 4296 days 20091102..20261208, MRI 0.3636 (VIX 21.92 SKEW 145.08 CAPE 37.687)
-breadth: 0 up / 0 down, sum 0.0%, top []
+2026-12-08T10:07:15Z 05:07 ET mode=pre run=48036349841
+updated: 4296 days 20091102..20261208, MRI 0.3571 (VIX 22.09 SKEW 144.83 CAPE 37.643)
+no change
 treasury n 2026: csv, last 2026-12-07
 treasury r 2026: csv, last 2026-12-07
 repo: rp/repo/all/results/search.json?startDate=2024-11-08&endDate=2026-12-08 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-08&endDate=2026-12-08
