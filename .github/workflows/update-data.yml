@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   
 concurrency:
   group: update-data
@@ -77,4 +78,18 @@ jobs:
               timeout 120 git fetch -q origin main && git reset -q --hard origin/main
             fi
             timeout 120 git push -q || echo "push failed; trying again next time"
+          fi
+      - name: SKEW estimate watch
+        # open an issue (GitHub notifies the owner) when the session shows a carried SKEW; close it on recovery
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          st=$(python -c 'import json; s=json.load(open("data/mri.json")).get("live",{}).get("skew",{}); print("1" if s.get("stalled") else "0")')
+          title="SKEWの推定が止まっています"
+          num=$(gh issue list --state open --search "in:title $title" --json number -q '.[0].number' 2>/dev/null || true)
+          if [ "$st" = "1" ]; then
+            msg="$(TZ=America/New_York date '+%Y-%m-%d %H:%M ET'): 取引時間中なのに SKEW が前日の確定値のまま。data/run_log.txt の skew_calc のエラーを確認。run $GITHUB_RUN_ID"
+            if [ -z "$num" ]; then gh issue create --title "$title" --body "$msg" || true; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "$(TZ=America/New_York date '+%Y-%m-%d %H:%M ET'): 推定が戻りました" || true
           fi
