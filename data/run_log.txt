@@ -1,12 +1,9 @@
-2026-12-09T16:37:13Z 11:37 ET mode=open run=48351298251
-vix: Cboe quote stale, CNBC 21.31 at 11:37
-spx: Cboe quote stale, CNBC 7256.3 at 11:37
-updated: 4297 days 20091102..20261209, MRI 0.3745 (VIX 21.31 SKEW 145.27 CAPE 37.675)
-breadth: 254 up / 241 down, sum 0.017%, top [['NVDA', 'NVIDIA', 2.85, 10.52, 0.145]]
+2026-12-09T17:07:13Z 12:07 ET mode=open run=48357599552
+vix: Cboe quote stale, CNBC 21.7 at 12:07
+spx: Cboe quote stale, CNBC 7239.46 at 12:07
+updated: 4297 days 20091102..20261209, MRI 0.3658 (VIX 21.7 SKEW 145.27 CAPE 37.587)
+breadth: 231 up / 269 down, sum -0.23%, top [['MU', 'Micron Technology', 10.31, 9.21, 0.1269]]
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
 repo: rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09
 repo: rp/repo/propositions/search.json?startDate=2024-11-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-09
-treasury n 2026: csv, last 2026-12-08
-treasury r 2026: csv, last 2026-12-08
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
