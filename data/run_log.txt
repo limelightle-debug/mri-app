@@ -1,11 +1,10 @@
-2026-12-09T08:07:23Z 03:07 ET mode=pre run=48257870108
+2026-12-09T08:37:12Z 03:37 ET mode=pre run=48262540755
 error: RuntimeError: no expiries around 30 days (found [('2027-01-08T16:00:00-05:00', 'SPXW'), ('2027-01-15T09:30:00-05:00', 'SPX')])
 skew_calc failed (1)
 warning: futures: 'last'
-updated: 4297 days 20091102..20261209, MRI 0.3666 (VIX 21.83 SKEW 145.27 CAPE 37.679)
+updated: 4297 days 20091102..20261209, MRI 0.3540 (VIX 22.72 SKEW 145.27 CAPE 37.679)
 breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
 repo: rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09
 repo: rp/repo/propositions/search.json?startDate=2024-11-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-09
-claims (DOL): 502 Server Error: Bad Gateway for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
