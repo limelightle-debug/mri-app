@@ -1,7 +1,6 @@
-2026-12-09T14:14:39Z 09:14 ET mode=pre run=48321443474
-warning: futures: 'last'
+2026-12-09T14:33:12Z 09:33 ET mode=open run=48325198809
 no change
-breadth: 0 up / 0 down, sum 0.0%, top []
+breadth: 220 up / 250 down, sum -0.143%, top [['MU', 'Micron Technology', 3.12, 2.77, 0.0383]]
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
 repo: rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09
