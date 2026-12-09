@@ -1,7 +1,8 @@
-2026-12-09T11:37:13Z 06:37 ET mode=pre run=48293196714
+2026-12-09T12:07:14Z 07:07 ET mode=pre run=48298279896
 error: RuntimeError: no expiries around 30 days (found [('2027-01-08T16:00:00-05:00', 'SPXW'), ('2027-01-15T09:30:00-05:00', 'SPX')])
 skew_calc failed (1)
-updated: 4297 days 20091102..20261209, MRI 0.3496 (VIX 22.66 SKEW 145.27 CAPE 37.508)
+warning: futures: 'last'
+updated: 4297 days 20091102..20261209, MRI 0.3542 (VIX 22.7 SKEW 145.27 CAPE 37.679)
 breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
