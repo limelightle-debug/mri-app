@@ -254,6 +254,45 @@ CNBC_Q = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/sym
           "&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1")
 
 
+def stale_check(live, vix, spx):
+    from mkt_calendar import session_mode
+    n = datetime.now(NY)
+    if session_mode(n) != "open" or n.hour * 60 + n.minute < 9 * 60 + 45:
+        return
+
+    def stale(name):
+        o = live.get(name)
+        if not o or o.get("date") != session_day(n):
+            return True
+        try:
+            at = datetime.strptime(o["time"], "%Y-%m-%d %H:%M").replace(tzinfo=NY)
+        except (KeyError, ValueError):
+            return True
+        return (n - at).total_seconds() > 25 * 60
+
+    want = [(name, sym) for name, sym in (("vix", ".VIX"), ("spx", ".SPX")) if stale(name)]
+    if not want:
+        return
+    try:
+        j = get(CNBC_Q.format("|".join(sym for _, sym in want)), timeout=20, tries=2).json()
+        qs = {q["symbol"]: q for q in j["FormattedQuoteResult"]["FormattedQuote"]}
+    except Exception as e:  # noqa: BLE001
+        print(f"warning: CNBC fallback: {e}", file=sys.stderr)
+        return
+    for name, sym in want:
+        try:
+            q = qs[sym]
+            at = datetime.fromisoformat(q["last_time"].replace("Z", "+00:00")).astimezone(NY)
+            v = num(str(q["last"]).replace(",", ""))
+        except (KeyError, ValueError, TypeError):
+            continue
+        if not v or (n - at).total_seconds() > 20 * 60 or ymd(at) != session_day(n):
+            continue
+        {"vix": vix, "spx": spx}[name][ymd(at)] = v
+        live[name] = {"date": ymd(at), "value": v, "time": at.strftime("%Y-%m-%d %H:%M"), "by": "cnbc"}
+        print(f"{name}: Cboe quote stale, CNBC {v} at {at:%H:%M}", file=sys.stderr)
+
+
 def futures_now():
     """Overnight, Cboe's VIX quote and the option quotes behind the estimates often stand still for hours (Cboe
     publishes them sparsely until about 3:00 ET), while the futures trade around the clock. Returns the front VIX
@@ -524,6 +563,9 @@ def build():
             if is_trading_day(datetime.strptime(str(q[0]), "%Y%m%d").date()):
                 series[q[0]] = q[1]
 
+    # Cboe's delayed quotes can freeze (on 2026-12-09 its API kept serving the 7:34 ET copy after the open): during
+    # the session, a VIX or S&P 500 quote older than 25 minutes is replaced by CNBC's (fresh within 20 minutes)
+    stale_check(live, vix, spx)
     now = datetime.now(NY)
     today = session_day(now)
     cur_m = today // 100
@@ -575,6 +617,14 @@ def build():
             skew[today] = est
             live["skew"] = {"date": today, "value": round(est, 2), "time": calc_time(),
                             "estimate": True, "close": skew[prev]}
+            # an estimate whose option quotes are over 45 minutes old in the regular session has stalled too
+            # (Cboe's feed froze on 2026-12-09)
+            try:
+                qt = datetime.fromisoformat(json.loads(SKEW_CALC.read_text(encoding="utf-8"))["quoteTime"]).astimezone(NY)
+                if mode == "open" and now.hour * 60 + now.minute >= 9 * 60 + 45 and (now - qt).total_seconds() > 45 * 60:
+                    live["skew"]["stalled"] = True
+            except (OSError, ValueError, KeyError):
+                pass
         else:
             skew[today] = skew[prev]
             live["skew"] = {"date": today, "value": skew[prev], "time": live.get("skew", {}).get("time", ""),
