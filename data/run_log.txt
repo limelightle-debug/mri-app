@@ -1,6 +1,6 @@
-2026-12-09T14:33:12Z 09:33 ET mode=open run=48325198809
+2026-12-09T14:37:13Z 09:37 ET mode=open run=48326026304
 no change
-breadth: 220 up / 250 down, sum -0.143%, top [['MU', 'Micron Technology', 3.12, 2.77, 0.0383]]
+breadth: 224 up / 243 down, sum 0.039%, top [['NVDA', 'NVIDIA', 3.34, 12.28, 0.17]]
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
 repo: rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09
