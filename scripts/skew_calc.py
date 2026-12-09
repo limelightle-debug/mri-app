@@ -213,10 +213,17 @@ def main():
     target = t + timedelta(days=30)
     near = [c for c in cand if c[0] <= target]
     nxt = [c for c in cand if c[0] > target]
-    if not near or not nxt:
+    if near and nxt:
+        pair = (near[-1], nxt[0])
+    elif len(cand) >= 2:
+        # no expiry on one side of 30 days (around holidays: on 2026-12-09 the Dec 31 week-end expiry was under 23 days
+        # and both Jan 8 and Jan 15 were past 30): Cboe then takes the two nearest eligible terms and extrapolates
+        # to 30 days with the same weights (one of them falls outside 0..1)
+        pair = (cand[0], cand[1]) if not near else (near[-2], near[-1])
+    else:
         raise RuntimeError(f"no expiries around 30 days (found {[(c[0].isoformat(), c[1]) for c in cand]})")
     out = []
-    for exp, root, strikes in (near[-1], nxt[0]):
+    for exp, root, strikes in pair:
         T = (exp - t).total_seconds() / (365 * 86400)
         m = term_moments(strikes, T)
         if not m:

@@ -23,7 +23,7 @@ import re
 import statistics
 import sys
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -200,14 +200,27 @@ def calc_usable(j):
     return bool(terms) and all(t.get("lowK") and t.get("F") and t["lowK"] <= 0.8 * t["F"] for t in terms)
 
 
-def skew_change(prev):
-    """How much the SKEW recomputed from the option quotes has moved since the close of `prev`."""
+def skew_change(prev, closes=None):
+    """How much the SKEW recomputed from the option quotes has moved since the close of `prev`.
+
+    Without a close-time estimate for `prev` (the recomputation failed that evening), the latest earlier day that has
+    one, within 5 days, stands in: the move since that close, less the official move from that close to `prev`'s
+    (`closes` is the official SKEW by day)."""
     try:
         j = json.loads(SKEW_CALC.read_text(encoding="utf-8"))
         at = datetime.fromisoformat(j["quoteTime"]).astimezone(NY)
-        anchor = j.get("anchors", {}).get(str(prev))
+        anchors = j.get("anchors", {})
+        anchor = anchors.get(str(prev))
     except (OSError, ValueError, KeyError):
         return None
+    shift = 0.0
+    if anchor is None and closes and prev in closes:
+        older = [int(k) for k in anchors if int(k) < prev and int(k) in closes]
+        if older:
+            d = max(older)
+            if (date(prev // 10000, prev // 100 % 100, prev % 100) - date(d // 10000, d // 100 % 100, d % 100)).days <= 5:
+                anchor = anchors[str(d)]
+                shift = closes[d] - closes[prev]
     # the estimate must be fresh and from a later session (overnight counts), with a close-time
     # estimate for `prev`
     if anchor is None or (datetime.now(NY) - at).total_seconds() > 4 * 3600 or session_day(at) <= prev or not calc_usable(j):
@@ -216,7 +229,7 @@ def skew_change(prev):
         return None
     # against the close-time value, not just the last result (which a weekend makes stale, so broken snapshots that
     # agree with each other got through); the bounds are skew_calc's (SANE_SKEW)
-    return None if abs(j["skew"] - anchor) > SANE_SKEW else j["skew"] - anchor
+    return None if abs(j["skew"] - anchor) > SANE_SKEW else j["skew"] - anchor + shift
 
 
 def vix_estimate(prev, close):
@@ -556,7 +569,7 @@ def build():
                            "time": fut["time"], "by": "futures"}
     if today in vix and today not in skew and skew:
         prev = max(d for d in skew if d < today)
-        chg = skew_change(prev)
+        chg = skew_change(prev, skew)
         if chg is not None:
             est = skew[prev] + chg
             skew[today] = est
