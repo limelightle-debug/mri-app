@@ -1,6 +1,8 @@
-2026-12-09T19:07:15Z 14:07 ET mode=open run=48382014638
-updated: 4297 days 20091102..20261209, MRI 0.3711 (VIX 21.43 SKEW 145.27 CAPE 37.623)
-breadth: 156 up / 342 down, sum -0.688%, top [['MU', 'Micron Technology', 9.25, 8.26, 0.1139]]
+2026-12-09T19:37:13Z 14:37 ET mode=open run=48388007047
+vix: Cboe quote stale, CNBC 22.6 at 14:37
+spx: Cboe quote stale, CNBC 7196.47 at 14:37
+updated: 4297 days 20091102..20261209, MRI 0.3462 (VIX 22.6 SKEW 145.27 CAPE 37.364)
+breadth: 151 up / 351 down, sum -0.726%, top [['MU', 'Micron Technology', 9.1, 8.12, 0.1119]]
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
 repo: rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09
