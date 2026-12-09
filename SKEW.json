@@ -1,0 +1,28 @@
+{
+ "timestamp": "2026-12-09 12:34:19",
+ "data": {
+  "symbol": "^SKEW",
+  "security_type": "index",
+  "exchange_id": 5,
+  "current_price": 145.27,
+  "price_change": 0.0,
+  "price_change_percent": 0.0,
+  "bid": 0.0,
+  "ask": 0.0,
+  "bid_size": 0,
+  "ask_size": 0,
+  "open": 0.0,
+  "high": 0.0,
+  "low": 0.0,
+  "close": 145.27,
+  "prev_day_close": 145.27,
+  "volume": 0,
+  "iv30": 0.0,
+  "iv30_change": 0.0,
+  "iv30_change_percent": null,
+  "seqno": 19060268307,
+  "last_trade_time": "2026-12-08T17:00:20",
+  "tick": "down"
+ },
+ "symbol": "_SKEW"
+}

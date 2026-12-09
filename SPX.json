@@ -1,0 +1,28 @@
+{
+ "timestamp": "2026-12-09 12:34:19",
+ "data": {
+  "symbol": "^SPX",
+  "security_type": "index",
+  "exchange_id": 5,
+  "current_price": 7257.0801,
+  "price_change": 34.5401,
+  "price_change_percent": 0.476,
+  "bid": 7199.5,
+  "ask": 7284.2798,
+  "bid_size": 1,
+  "ask_size": 1,
+  "open": 7235.29,
+  "high": 7270.1001,
+  "low": 7204.8901,
+  "close": 7257.08,
+  "prev_day_close": 7257.0801,
+  "volume": 0,
+  "iv30": 18.43,
+  "iv30_change": 0.821,
+  "iv30_change_percent": 4.6624,
+  "seqno": 19047085168,
+  "last_trade_time": "2026-12-08T16:14:59",
+  "tick": "up"
+ },
+ "symbol": "_SPX"
+}

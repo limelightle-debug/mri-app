@@ -1,0 +1,28 @@
+{
+ "timestamp": "2026-12-09 12:34:19",
+ "data": {
+  "symbol": "^VIX",
+  "security_type": "index",
+  "exchange_id": 5,
+  "current_price": 22.62,
+  "price_change": 0.79,
+  "price_change_percent": 3.6189,
+  "bid": 0.0,
+  "ask": 0.0,
+  "bid_size": 0,
+  "ask_size": 0,
+  "open": 22.66,
+  "high": 23.66,
+  "low": 21.4,
+  "close": 21.83,
+  "prev_day_close": 21.83,
+  "volume": 0,
+  "iv30": 97.726,
+  "iv30_change": 2.466,
+  "iv30_change_percent": 2.5887,
+  "seqno": 19943993062,
+  "last_trade_time": "2026-12-08T16:15:01",
+  "tick": "up"
+ },
+ "symbol": "_VIX"
+}
