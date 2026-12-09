@@ -1,6 +1,6 @@
-2026-12-09T14:11:10Z 09:11 ET mode=pre run=48320759159
+2026-12-09T14:14:39Z 09:14 ET mode=pre run=48321443474
 warning: futures: 'last'
-updated: 4297 days 20091102..20261209, MRI 0.3373 (VIX 22.62 SKEW 143.54 CAPE 37.679)
+no change
 breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
