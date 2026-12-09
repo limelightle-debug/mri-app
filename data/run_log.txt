@@ -1,9 +1,12 @@
-2026-12-08T22:37:23Z 17:37 ET mode=closed run=48178285582
+2026-12-09T04:16:24Z 23:16 ET mode=night run=48227193996
 error: RuntimeError: no expiries around 30 days (found [('2027-01-08T16:00:00-05:00', 'SPXW'), ('2027-01-15T09:30:00-05:00', 'SPX')])
 skew_calc failed (1)
 updated: 4296 days 20091102..20261208, MRI 0.3666 (VIX 21.83 SKEW 145.27 CAPE 37.679)
-no change
+breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-08
 treasury r 2026: csv, last 2026-12-08
-repo: rp/repo/all/results/search.json?startDate=2024-11-08&endDate=2026-12-08 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-08&endDate=2026-12-08
-repo: rp/repo/propositions/search.json?startDate=2024-11-08 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-08
+repo: rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-09&endDate=2026-12-09
+repo: rp/repo/propositions/search.json?startDate=2024-11-09 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-09
+treasury n 2026: csv, last 2026-12-08
+treasury r 2026: csv, last 2026-12-08
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
