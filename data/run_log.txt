@@ -1,8 +1,7 @@
-2026-12-10T22:07:13Z 17:07 ET mode=open run=48658876360
-updated: 4298 days 20091102..20261210, MRI 0.2094 (VIX 26.23 SKEW 137.51 CAPE 36.586)
+2026-12-10T22:37:12Z 17:37 ET mode=closed run=48664174262
+updated: 4298 days 20091102..20261210, MRI 0.2328 (VIX 26.23 SKEW 140.11 CAPE 36.586)
 no change
 treasury n 2026: csv, last 2026-12-10
 treasury r 2026: csv, last 2026-12-10
 repo: rp/repo/all/results/search.json?startDate=2024-11-10&endDate=2026-12-10 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-10&endDate=2026-12-10
 repo: rp/repo/propositions/search.json?startDate=2024-11-10 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-10
-gdpnow: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
