@@ -1,7 +1,8 @@
-2026-12-10T21:37:15Z 16:37 ET mode=open run=48653359782
-updated: 4298 days 20091102..20261210, MRI 0.2092 (VIX 26.23 SKEW 137.49 CAPE 36.586)
-breadth: 29 up / 474 down, sum -2.895%, top [['AVGO', 'Broadcom', 1.99, 3.43, 0.0472]]
+2026-12-10T22:07:13Z 17:07 ET mode=open run=48658876360
+updated: 4298 days 20091102..20261210, MRI 0.2094 (VIX 26.23 SKEW 137.51 CAPE 36.586)
+no change
 treasury n 2026: csv, last 2026-12-10
 treasury r 2026: csv, last 2026-12-10
 repo: rp/repo/all/results/search.json?startDate=2024-11-10&endDate=2026-12-10 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-10&endDate=2026-12-10
 repo: rp/repo/propositions/search.json?startDate=2024-11-10 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-10
+gdpnow: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
