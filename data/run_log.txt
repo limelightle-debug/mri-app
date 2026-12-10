@@ -1,10 +1,7 @@
-2026-12-10T20:07:14Z 15:07 ET mode=open run=48636137481
-updated: 4298 days 20091102..20261210, MRI 0.2227 (VIX 25.46 SKEW 137.83 CAPE 36.728)
-breadth: 28 up / 475 down, sum -2.656%, top [['AVGO', 'Broadcom', 2.54, 4.38, 0.0603]]
+2026-12-10T20:37:12Z 15:37 ET mode=open run=48642011401
+updated: 4298 days 20091102..20261210, MRI 0.2208 (VIX 25.98 SKEW 138.41 CAPE 36.643)
+breadth: 24 up / 478 down, sum -2.604%, top [['AVGO', 'Broadcom', 3.28, 5.65, 0.0778]]
 treasury n 2026: csv, last 2026-12-09
 treasury r 2026: csv, last 2026-12-09
 repo: rp/repo/all/results/search.json?startDate=2024-11-10&endDate=2026-12-10 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-10&endDate=2026-12-10
 repo: rp/repo/propositions/search.json?startDate=2024-11-10 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-10
-treasury n 2026: csv, last 2026-12-09
-treasury r 2026: csv, last 2026-12-09
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
