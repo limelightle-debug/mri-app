@@ -631,10 +631,12 @@ def build():
                             "carried": True}
             # carried while the option quotes should be giving an estimate: the recomputation has stalled (on
             # 2026-12-08/09 a holiday-shifted expiry stopped it for a session and nobody saw it). The app colours the
-            # tag and the workflow opens a GitHub issue. Not before 4:00 ET in the pre-session or 21:30 ET at night,
-            # when the quotes may still be too thin to use.
+            # tag and the workflow opens a GitHub issue. Not before 4:00 ET in the pre-session, when the quotes may
+            # still be too thin to use.
             m = now.hour * 60 + now.minute
-            if mode == "open" or (mode == "pre" and m >= 4 * 60) or (mode == "night" and (m >= 21 * 60 + 30 or m < 3 * 60)):
+            # (not at night: Cboe's delayed chain can sit on the after-hours copy well into the overnight session,
+            # so a carried value there is not a stall; 2026-12-10 21:32 ET raised a false alarm)
+            if mode == "open" or (mode == "pre" and m >= 4 * 60):
                 live["skew"]["stalled"] = True
     # the S&P 500 does not trade overnight: its last close stands for the session until it opens
     if today in vix and today not in spx and spx:
