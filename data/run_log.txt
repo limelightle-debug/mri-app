@@ -1,7 +1,8 @@
-2026-12-14T13:07:15Z 08:07 ET mode=pre run=49293250453
-updated: 4300 days 20091102..20261214, MRI 0.2583 (VIX 23.59 SKEW 139.43 CAPE 36.776)
+2026-12-14T13:37:20Z 08:37 ET mode=pre run=49298985087
+updated: 4300 days 20091102..20261214, MRI 0.2547 (VIX 23.8 SKEW 139.39 CAPE 36.751)
 no change
 treasury n 2026: csv, last 2026-12-11
 treasury r 2026: csv, last 2026-12-11
 repo: rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14
 repo: rp/repo/propositions/search.json?startDate=2024-11-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-14
+bls: BLS: REQUEST_NOT_PROCESSED ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']
