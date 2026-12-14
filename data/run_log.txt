@@ -1,6 +1,6 @@
-2026-12-14T15:07:15Z 10:07 ET mode=open run=49317418086
-updated: 4300 days 20091102..20261214, MRI 0.2893 (VIX 22.34 SKEW 140.42 CAPE 36.97)
-breadth: 329 up / 170 down, sum 0.654%, top [['MU', 'Micron Technology', 5.88, 5.49, 0.0776]]
+2026-12-14T15:37:17Z 10:37 ET mode=open run=49323982172
+updated: 4300 days 20091102..20261214, MRI 0.3050 (VIX 22.42 SKEW 142.24 CAPE 36.927)
+breadth: 309 up / 191 down, sum 0.529%, top [['AVGO', 'Broadcom', 2.94, 5.25, 0.0744]]
 treasury n 2026: csv, last 2026-12-11
 treasury r 2026: csv, last 2026-12-11
 repo: rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14
