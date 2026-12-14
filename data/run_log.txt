@@ -1,8 +1,8 @@
-2026-12-14T22:07:21Z 17:07 ET mode=open run=49404844122
-spx: Cboe quote stale, CNBC 6984.58 at 16:53
-updated: 4300 days 20091102..20261214, MRI 0.2893 (VIX 24.61 SKEW 144.98 CAPE 36.264)
+2026-12-14T22:37:13Z 17:37 ET mode=closed run=49410561098
+updated: 4300 days 20091102..20261214, MRI 0.2750 (VIX 24.61 SKEW 143.61 CAPE 36.264)
 no change
 treasury n 2026: csv, last 2026-12-14
 treasury r 2026: csv, last 2026-12-14
 repo: rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14
 repo: rp/repo/propositions/search.json?startDate=2024-11-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-14
+claims (DOL): claims: no rows
