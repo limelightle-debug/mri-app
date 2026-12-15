@@ -1,8 +1,10 @@
-2026-12-14T22:37:13Z 17:37 ET mode=closed run=49410561098
+2026-12-15T03:23:33Z 22:23 ET mode=night run=49454584552
 updated: 4300 days 20091102..20261214, MRI 0.2750 (VIX 24.61 SKEW 143.61 CAPE 36.264)
-no change
+breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-14
 treasury r 2026: csv, last 2026-12-14
-repo: rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-14&endDate=2026-12-14
-repo: rp/repo/propositions/search.json?startDate=2024-11-14 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-14
-claims (DOL): claims: no rows
+repo: rp/repo/all/results/search.json?startDate=2024-11-15&endDate=2026-12-15 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-15&endDate=2026-12-15
+repo: rp/repo/propositions/search.json?startDate=2024-11-15 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-15
+treasury n 2026: csv, last 2026-12-14
+treasury r 2026: csv, last 2026-12-14
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
