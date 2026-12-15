@@ -1,7 +1,8 @@
-2026-12-15T16:07:13Z 11:07 ET mode=open run=49584909050
-updated: 4301 days 20091102..20261215, MRI 0.2411 (VIX 24.92 SKEW 140.85 CAPE 36.145)
-breadth: 137 up / 365 down, sum -0.305%, top [['MU', 'Micron Technology', 4.49, 4.4, 0.0631]]
+2026-12-15T16:10:00Z 11:10 ET mode=open run=49585526211
+updated: 4301 days 20091102..20261215, MRI 0.2341 (VIX 25.21 SKEW 140.53 CAPE 36.101)
+breadth: 144 up / 358 down, sum -0.21%, top [['MU', 'Micron Technology', 4.78, 4.68, 0.067]]
 treasury n 2026: csv, last 2026-12-14
 treasury r 2026: csv, last 2026-12-14
 repo: rp/repo/all/results/search.json?startDate=2024-11-15&endDate=2026-12-15 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-15&endDate=2026-12-15
 repo: rp/repo/propositions/search.json?startDate=2024-11-15 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-15
+claims (DOL): claims: no rows
