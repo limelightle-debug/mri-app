@@ -1,8 +1,17 @@
-2026-12-16T10:37:14Z 05:37 ET mode=pre run=49776805434
-updated: 4302 days 20091102..20261216, MRI 0.1948 (VIX 24.52 SKEW 135.5 CAPE 35.98)
-only 439 quotes
+2026-12-16T11:07:13Z 06:07 ET mode=pre run=49782170967
+warning: futures: 'last'
+updated: 4302 days 20091102..20261216, MRI 0.1898 (VIX 24.64 SKEW 135.15 CAPE 35.928)
+only 398 quotes
 update_breadth failed (1)
 treasury n 2026: csv, last 2026-12-15
 treasury r 2026: csv, last 2026-12-15
 repo: rp/repo/all/results/search.json?startDate=2024-11-16&endDate=2026-12-16 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-16&endDate=2026-12-16
 repo: rp/repo/propositions/search.json?startDate=2024-11-16 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-16
+Traceback (most recent call last):
+  File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 127, in <module>
+    main()
+  File "/home/runner/work/mri-app/mri-app/scripts/update_fedwatch.py", line 110, in main
+    hist.append([day] + [m["moves"] for m in res["meetings"][:4]] + [res["meetings"][0]["date"]])
+                                                                     ~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+update_fedwatch failed (1)
