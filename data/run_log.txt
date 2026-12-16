@@ -1,6 +1,6 @@
-2026-12-16T09:07:23Z 04:07 ET mode=pre run=49760253315
-updated: 4302 days 20091102..20261216, MRI 0.1993 (VIX 24.37 SKEW 135.73 CAPE 36.029)
-only 448 quotes
+2026-12-16T09:37:13Z 04:37 ET mode=pre run=49765790408
+updated: 4302 days 20091102..20261216, MRI 0.2043 (VIX 24.23 SKEW 136.05 CAPE 36.071)
+only 441 quotes
 update_breadth failed (1)
 treasury n 2026: csv, last 2026-12-15
 treasury r 2026: csv, last 2026-12-15
