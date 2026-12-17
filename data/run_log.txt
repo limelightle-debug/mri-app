@@ -1,6 +1,6 @@
-2026-12-17T21:07:18Z 16:07 ET mode=open run=50157784157
-updated: 4303 days 20091102..20261217, MRI 0.3318 (VIX 20.4 SKEW 140.85 CAPE 37.247)
-breadth: 415 up / 87 down, sum 3.147%, top [['NVDA', 'NVIDIA', 11.9, 40.3, 0.5779]]
+2026-12-17T21:37:37Z 16:37 ET mode=open run=50163551489
+updated: 4303 days 20091102..20261217, MRI 0.3353 (VIX 20.38 SKEW 140.82 CAPE 37.365)
+breadth: 415 up / 87 down, sum 3.14%, top [['NVDA', 'NVIDIA', 11.75, 39.81, 0.5708]]
 treasury n 2026: csv, last 2026-12-17
 treasury r 2026: csv, last 2026-12-17
 repo: rp/repo/all/results/search.json?startDate=2024-11-17&endDate=2026-12-17 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-17&endDate=2026-12-17
