@@ -1,13 +1,8 @@
-2026-12-17T14:37:25Z 09:37 ET mode=open run=50077777888
-updated: 4303 days 20091102..20261217, MRI 0.2531 (VIX 22.0 SKEW 136.9 CAPE 36.61)
-breadth: 306 up / 194 down, sum 1.499%, top [['NVDA', 'NVIDIA', 8.31, 27.83, 0.4038]]
+2026-12-17T15:07:14Z 10:07 ET mode=open run=50084091946
+updated: 4303 days 20091102..20261217, MRI 0.2847 (VIX 21.39 SKEW 138.55 CAPE 36.919)
+breadth: 362 up / 140 down, sum 2.175%, top [['NVDA', 'NVIDIA', 8.91, 30.16, 0.4325]]
 treasury n 2026: csv, last 2026-12-16
 treasury r 2026: csv, last 2026-12-16
 repo: rp/repo/all/results/search.json?startDate=2024-11-17&endDate=2026-12-17 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-17&endDate=2026-12-17
 repo: rp/repo/propositions/search.json?startDate=2024-11-17 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-17
-pce: 403 Client Error: Forbidden for url: https://apps.bea.gov/national/Release/TXT/NipaDataM.txt
 claims (DOL): 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
-gdp: 403 Client Error: Forbidden for url: https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt
-treasury n 2026: csv, last 2026-12-16
-treasury r 2026: csv, last 2026-12-16
-cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
