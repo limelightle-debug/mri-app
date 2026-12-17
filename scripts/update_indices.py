@@ -1,7 +1,8 @@
 """Major US indices and the S&P 500 sector ETFs for the institute's morning paper: data/indices.json.
 
 Each item tries its sources in turn (Cboe's delayed quotes first, then Nasdaq.com) and keeps the first
-that answers. Writes the file only when a value changed, so runs while the market is closed make no commits.
+that answers with a recent quote: a source whose quote is days old (Cboe's _SOX stalled on 2026-11-04 and
+was shown as the session's move) is passed over for the next. Writes the file only when a value changed, so runs while the market is closed make no commits.
 """
 import json
 import sys
@@ -19,13 +20,17 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 NASDAQ_H = {"User-Agent": UA, "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9",
             "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 
-# key, name (ja, en), sources: ("cboe", symbol, scale) or ("nasdaq", symbol, assetclass, scale)
+CNBC = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols={}"
+        "&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=0&output=json&events=1")
+STALE_DAYS = 4  # a quote older than this (calendar days) is a stalled feed, not the last session
+
+# key, name (ja, en), sources: ("cboe", symbol, scale), ("nasdaq", symbol, assetclass, scale) or ("cnbc", symbol, scale)
 INDICES = [
     ("SPX", "S&P500", "S&P 500", [("cboe", "_SPX", 1), ("nasdaq", "SPX", "index", 1)]),
     ("NDX", "ナスダック100", "Nasdaq 100", [("cboe", "_NDX", 1), ("nasdaq", "NDX", "index", 1)]),
     ("DJI", "ダウ平均", "Dow Jones", [("cboe", "_DJX", 100), ("nasdaq", "DJIA", "index", 1), ("nasdaq", "INDU", "index", 1)]),
     ("RUT", "ラッセル2000", "Russell 2000", [("cboe", "_RUT", 1), ("nasdaq", "RUT", "index", 1)]),
-    ("SOX", "半導体指数", "Semiconductors (SOX)", [("nasdaq", "SOX", "index", 1), ("cboe", "_SOX", 1)]),
+    ("SOX", "半導体指数", "Semiconductors (SOX)", [("nasdaq", "SOX", "index", 1), ("cnbc", ".SOX", 1), ("cboe", "_SOX", 1)]),
 ]
 SECTORS = [
     ("XLK", "テクノロジー", "Technology"), ("XLC", "通信サービス", "Communication Services"),
@@ -64,11 +69,27 @@ def nasdaq(sym, cls, scale=1):
     return {"price": round(price * scale, 2), "prev": round((price - chg) * scale, 2), "time": p.get("lastTradeTimestamp")}
 
 
+def cnbc(sym, scale=1):
+    r = requests.get(CNBC.format(sym), headers={"User-Agent": UA}, timeout=30)
+    r.raise_for_status()
+    rows = ((r.json().get("FormattedQuoteResult") or {}).get("FormattedQuote")) or []
+    if not rows or not rows[0].get("last"):
+        raise ValueError(f"no price for {sym}")
+    q = rows[0]
+    return {"price": round(num(q["last"]) * scale, 2), "prev": round(num(q["previous_day_closing"]) * scale, 2),
+            "time": q.get("last_time")}
+
+
 def fetch(sources):
     errs = []
+    today = int(datetime.now(ZoneInfo("America/New_York")).strftime("%Y%m%d"))
     for s in sources:
         try:
-            q = cboe(s[1], s[2]) if s[0] == "cboe" else nasdaq(s[1], s[2], s[3])
+            q = (cboe(s[1], s[2]) if s[0] == "cboe" else cnbc(s[1], s[2]) if s[0] == "cnbc"
+                 else nasdaq(s[1], s[2], s[3]))
+            day = qday(q.get("time"))
+            if day and (datetime.strptime(str(today), "%Y%m%d") - datetime.strptime(str(day), "%Y%m%d")).days > STALE_DAYS:
+                raise ValueError(f"stale quote from {day}")
             q["src"] = f"{s[0]}:{s[1]}"
             q["pct"] = round((q["price"] / q["prev"] - 1) * 100, 2) if q["prev"] else None
             return q, errs
@@ -132,10 +153,16 @@ def main():
     if not out["indices"] and not out["sectors"]:
         print("no data:", *out["errors"], sep="\n", file=sys.stderr)
         sys.exit(1)
-    # keep an item that failed this time from the last good file
+    # keep an item that failed this time from the last good file, unless that quote has gone stale
+    # (better no row than a weeks-old move shown as the session's)
+    def fresh(x):
+        d = qday(x.get("time"))
+        return bool(d) and (now_ny.date() - datetime.strptime(str(d), "%Y%m%d").date()).days <= STALE_DAYS
+
+    now_ny = datetime.now(ZoneInfo("America/New_York"))
     for part in ("indices", "sectors"):
         have = {x["k"] for x in out[part]}
-        out[part] += [x for x in old.get(part, []) if x["k"] not in have]
+        out[part] += [x for x in old.get(part, []) if x["k"] not in have and fresh(x)]
     out["hist"] = hist
     same = all(old.get(p) == out[p] for p in ("indices", "sectors", "hist"))
     if same and old:
