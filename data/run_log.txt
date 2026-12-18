@@ -1,6 +1,6 @@
-2026-12-18T21:07:18Z 16:07 ET mode=open run=50388516952
-updated: 4304 days 20091102..20261218, MRI 0.4773 (VIX 17.53 SKEW 147.69 CAPE 37.893)
-breadth: 405 up / 97 down, sum 1.466%, top [['AAPL', 'Apple', 2.8, 15.97, 0.2219]]
+2026-12-18T21:37:15Z 16:37 ET mode=open run=50393502333
+updated: 4304 days 20091102..20261218, MRI 0.4736 (VIX 17.39 SKEW 147.0 CAPE 37.909)
+breadth: 405 up / 97 down, sum 1.462%, top [['AAPL', 'Apple', 2.75, 15.67, 0.2178]]
 treasury n 2026: csv, last 2026-12-18
 treasury r 2026: csv, last 2026-12-18
 repo: rp/repo/all/results/search.json?startDate=2024-11-18&endDate=2026-12-18 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-18&endDate=2026-12-18
