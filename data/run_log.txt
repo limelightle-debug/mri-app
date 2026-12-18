@@ -1,8 +1,11 @@
-2026-12-18T14:07:20Z 09:07 ET mode=pre run=50311725708
-updated: 4304 days 20091102..20261218, MRI 0.3056 (VIX 20.71 SKEW 138.48 CAPE 37.291)
-no change
+2026-12-18T14:37:20Z 09:37 ET mode=open run=50317216184
+updated: 4304 days 20091102..20261218, MRI 0.3264 (VIX 20.21 SKEW 139.59 CAPE 37.362)
+breadth: 378 up / 121 down, sum 0.083%, top [['MSFT', 'Microsoft', 1.09, 3.98, 0.057]]
 treasury n 2026: csv, last 2026-12-17
 treasury r 2026: csv, last 2026-12-17
 repo: rp/repo/all/results/search.json?startDate=2024-11-18&endDate=2026-12-18 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-18&endDate=2026-12-18
 repo: rp/repo/propositions/search.json?startDate=2024-11-18 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-18
 claims (DOL): 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
+treasury n 2026: csv, last 2026-12-17
+treasury r 2026: csv, last 2026-12-17
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
