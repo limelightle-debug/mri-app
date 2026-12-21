@@ -1,11 +1,11 @@
-2026-12-19T01:30:37Z 20:30 ET mode=closed run=50425614102
-no change
-no change
+2026-12-21T08:07:19Z 03:07 ET mode=pre run=50757028953
+updated: 4305 days 20091102..20261221, MRI 0.4386 (VIX 17.492 SKEW 143.48 CAPE 38.032)
+breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-18
 treasury r 2026: csv, last 2026-12-18
-repo: rp/repo/all/results/search.json?startDate=2024-11-19&endDate=2026-12-19 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-19&endDate=2026-12-19
-repo: rp/repo/propositions/search.json?startDate=2024-11-19 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-19
-claims (FRED): 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA,CCSA&cosd=2023-12-13
+repo: rp/repo/all/results/search.json?startDate=2024-11-21&endDate=2026-12-21 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-21&endDate=2026-12-21
+repo: rp/repo/propositions/search.json?startDate=2024-11-21 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-21
+claims (FRED): 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA,CCSA&cosd=2023-12-15
 claims: 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
 Traceback (most recent call last):
   File "/home/runner/work/mri-app/mri-app/scripts/update_oas.py", line 56, in <module>
@@ -14,5 +14,15 @@ Traceback (most recent call last):
     r.raise_for_status()
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2,BAMLC0A0CM&cosd=2023-12-20
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2,BAMLC0A0CM&cosd=2023-12-22
 update_oas failed (1)
+treasury n 2026: csv, last 2026-12-18
+treasury r 2026: csv, last 2026-12-18
+fomc: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDTARMDLR&cosd=2012-01-01
+fiscal: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP&cosd=1980-01-01
+fedlong: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2003-01-01
+jp: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRSTCI01JPM156N&cosd=1990-01-01
+jpcpi: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=JPNCPIALLMINMEI&cosd=1990-01-01
+cpi: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=1980-01-01
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
+lwnow: 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=1960-01-01
