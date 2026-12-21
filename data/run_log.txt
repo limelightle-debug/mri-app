@@ -1,6 +1,6 @@
-2026-12-21T15:37:40Z 10:37 ET mode=open run=50835971646
-updated: 4305 days 20091102..20261221, MRI 0.4951 (VIX 17.32 SKEW 148.32 CAPE 38.11)
-breadth: 254 up / 247 down, sum 0.612%, top [['MSFT', 'Microsoft', 2.84, 10.91, 0.1494]]
+2026-12-21T16:07:38Z 11:07 ET mode=open run=50841971360
+updated: 4305 days 20091102..20261221, MRI 0.5026 (VIX 17.17 SKEW 148.47 CAPE 38.197)
+breadth: 329 up / 173 down, sum 0.741%, top [['MSFT', 'Microsoft', 2.91, 11.17, 0.153]]
 treasury n 2026: csv, last 2026-12-18
 treasury r 2026: csv, last 2026-12-18
 repo: rp/repo/all/results/search.json?startDate=2024-11-21&endDate=2026-12-21 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-21&endDate=2026-12-21
