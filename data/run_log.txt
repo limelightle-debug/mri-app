@@ -1,10 +1,11 @@
-2026-12-21T19:07:17Z 14:07 ET mode=open run=50876734179
-updated: 4305 days 20091102..20261221, MRI 0.5377 (VIX 17.08 SKEW 152.16 CAPE 38.11)
-breadth: 303 up / 197 down, sum 0.447%, top [['MSFT', 'Microsoft', 1.76, 6.74, 0.0923]]
+2026-12-21T19:37:34Z 14:37 ET mode=open run=50882353852
+updated: 4305 days 20091102..20261221, MRI 0.5425 (VIX 17.1 SKEW 152.78 CAPE 38.096)
+breadth: 320 up / 181 down, sum 0.442%, top [['MSFT', 'Microsoft', 1.48, 5.7, 0.078]]
 treasury n 2026: csv, last 2026-12-18
 treasury r 2026: csv, last 2026-12-18
 repo: rp/repo/all/results/search.json?startDate=2024-11-21&endDate=2026-12-21 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-21&endDate=2026-12-21
 repo: rp/repo/propositions/search.json?startDate=2024-11-21 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-21
+bls: BLS: REQUEST_NOT_PROCESSED ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']
 claims (FRED): 403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA,CCSA&cosd=2023-12-15
 claims: 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
 Traceback (most recent call last):
