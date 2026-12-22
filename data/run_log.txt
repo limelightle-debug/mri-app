@@ -1,6 +1,6 @@
-2026-12-22T21:37:17Z 16:37 ET mode=open run=51176264303
-updated: 4306 days 20091102..20261222, MRI 0.5133 (VIX 17.35 SKEW 150.58 CAPE 37.995)
-breadth: 309 up / 191 down, sum -0.428%, top [['AMZN', 'Amazon.com', 1.19, 3.62, 0.0492]]
+2026-12-22T22:07:23Z 17:07 ET mode=open run=51182285552
+updated: 4306 days 20091102..20261222, MRI 0.5132 (VIX 17.35 SKEW 150.57 CAPE 37.995)
+no change
 treasury n 2026: csv, last 2026-12-22
 treasury r 2026: csv, last 2026-12-22
 repo: rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22
