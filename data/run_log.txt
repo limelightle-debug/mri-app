@@ -1,6 +1,6 @@
-2026-12-22T19:07:19Z 14:07 ET mode=open run=51144611598
-updated: 4306 days 20091102..20261222, MRI 0.5144 (VIX 17.11 SKEW 150.2 CAPE 37.984)
-breadth: 288 up / 213 down, sum -0.503%, top [['META', 'Meta Platforms', 1.68, 3.09, 0.0421]]
+2026-12-22T19:37:16Z 14:37 ET mode=open run=51151087959
+updated: 4306 days 20091102..20261222, MRI 0.4961 (VIX 17.39 SKEW 149.09 CAPE 37.944)
+breadth: 274 up / 228 down, sum -0.549%, top [['META', 'Meta Platforms', 1.57, 2.9, 0.0394]]
 treasury n 2026: csv, last 2026-12-21
 treasury r 2026: csv, last 2026-12-21
 repo: rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22
