@@ -1,8 +1,10 @@
-2026-12-22T09:37:17Z 04:37 ET mode=pre run=51024073489
-updated: 4306 days 20091102..20261222, MRI 0.5014 (VIX 17.58 SKEW 149.56 CAPE 38.089)
+2026-12-22T10:07:16Z 05:07 ET mode=pre run=51029946719
+updated: 4306 days 20091102..20261222, MRI 0.4949 (VIX 17.73 SKEW 149.37 CAPE 38.042)
 no change
 treasury n 2026: csv, last 2026-12-21
 treasury r 2026: csv, last 2026-12-21
+fed: 502 Server Error: Bad Gateway for url: https://www.federalreserve.gov/releases/h41/current/
+m2: 502 Server Error: Bad Gateway for url: https://www.federalreserve.gov/releases/h6/current/default.htm
 repo: rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22
 repo: rp/repo/propositions/search.json?startDate=2024-11-22 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-22
 claims (DOL): 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
