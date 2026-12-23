@@ -1,10 +1,8 @@
-2026-12-23T13:07:19Z 08:07 ET mode=pre run=51339698370
-updated: 4307 days 20091102..20261223, MRI 0.5202 (VIX 17.18 SKEW 150.7 CAPE 38.061)
+2026-12-23T13:37:18Z 08:37 ET mode=pre run=51345675954
+updated: 4307 days 20091102..20261223, MRI 0.5152 (VIX 17.18 SKEW 150.12 CAPE 38.079)
 no change
 treasury n 2026: csv, last 2026-12-22
 treasury r 2026: csv, last 2026-12-22
 repo: rp/repo/all/results/search.json?startDate=2024-11-23&endDate=2026-12-23 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-23&endDate=2026-12-23
 repo: rp/repo/propositions/search.json?startDate=2024-11-23 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-23
-pce: PCE: no DPCERG rows
 claims (DOL): 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
-gdp: GDP: no A191RL rows
