@@ -1,8 +1,12 @@
-2026-12-22T22:37:16Z 17:37 ET mode=closed run=51188222593
-updated: 4306 days 20091102..20261222, MRI 0.5300 (VIX 17.35 SKEW 152.34 CAPE 37.995)
+2026-12-23T00:45:22Z 19:45 ET mode=closed run=51211395869
+no change
 no change
 treasury n 2026: csv, last 2026-12-22
 treasury r 2026: csv, last 2026-12-22
-repo: rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-22&endDate=2026-12-22
-repo: rp/repo/propositions/search.json?startDate=2024-11-22 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-22
+repo: rp/repo/all/results/search.json?startDate=2024-11-23&endDate=2026-12-23 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-23&endDate=2026-12-23
+repo: rp/repo/propositions/search.json?startDate=2024-11-23 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/propositions/search.json?startDate=2024-11-23
 claims (DOL): 403 Client Error: Forbidden for url: https://oui.doleta.gov/unemploy/wkclaims/report.asp
+treasury n 2026: csv, last 2026-12-22
+treasury r 2026: csv, last 2026-12-22
+CNBC BTC.CM= 10Y: 503 Server Error: Service Unavailable for url: https://ts-api.cnbc.com/harmony/app/charts/10Y.json?symbol=BTC.CM%3D
+cape: HTTPSConnectionPool(host='www.multpl.com', port=443): Max retries exceeded with url: /shiller-pe/table/by-month (Caused by NewConnectionError("HTTPSConnection(host='www.multpl.com', port=443): Failed to establish a new connection: [Errno 111] Connection refused")); using MRI's month-end table
