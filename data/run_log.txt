@@ -1,6 +1,6 @@
-2026-12-23T14:07:18Z 09:07 ET mode=pre run=51351708387
-updated: 4307 days 20091102..20261223, MRI 0.5068 (VIX 17.29 SKEW 149.72 CAPE 38.012)
-no change
+2026-12-23T14:37:16Z 09:37 ET mode=open run=51358011747
+updated: 4307 days 20091102..20261223, MRI 0.5039 (VIX 17.3 SKEW 149.56 CAPE 37.977)
+breadth: 357 up / 140 down, sum -0.061%, top [['MRK', 'Merck', 1.52, 0.59, 0.0081]]
 treasury n 2026: csv, last 2026-12-22
 treasury r 2026: csv, last 2026-12-22
 repo: rp/repo/all/results/search.json?startDate=2024-11-23&endDate=2026-12-23 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-23&endDate=2026-12-23
