@@ -1,4 +1,4 @@
-2026-12-24T20:07:15Z 15:07 ET mode=open run=51658551260
+2026-12-24T20:20:36Z 15:20 ET mode=open run=51660443693
 error: RuntimeError: cannot compute SPXW 2027-01-22 16:00:00-05:00
 skew_calc failed (1)
 no change
