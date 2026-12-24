@@ -1,5 +1,8 @@
-2026-12-24T18:07:19Z 13:07 ET mode=open run=51640579265
-updated: 4308 days 20091102..20261224, MRI 0.6057 (VIX 14.95 SKEW 153.03 CAPE 38.549)
+2026-12-24T18:37:16Z 13:37 ET mode=open run=51645258190
+error: RuntimeError: cannot compute SPXW 2027-01-22 16:00:00-05:00
+anchor taken from the last estimate before the close
+skew_calc failed (1)
+updated: 4308 days 20091102..20261224, MRI 0.6095 (VIX 14.82 SKEW 153.03 CAPE 38.581)
 breadth: 444 up / 59 down, sum 0.718%, top [['MSFT', 'Microsoft', 1.4, 5.56, 0.0754]]
 treasury n 2026: csv, last 2026-12-23
 treasury r 2026: csv, last 2026-12-23
