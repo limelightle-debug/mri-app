@@ -1,9 +1,8 @@
-2026-12-24T18:37:16Z 13:37 ET mode=open run=51645258190
+2026-12-24T19:07:24Z 14:07 ET mode=open run=51649765571
 error: RuntimeError: cannot compute SPXW 2027-01-22 16:00:00-05:00
-anchor taken from the last estimate before the close
 skew_calc failed (1)
 updated: 4308 days 20091102..20261224, MRI 0.6095 (VIX 14.82 SKEW 153.03 CAPE 38.581)
-breadth: 444 up / 59 down, sum 0.718%, top [['MSFT', 'Microsoft', 1.4, 5.56, 0.0754]]
+no change
 treasury n 2026: csv, last 2026-12-23
 treasury r 2026: csv, last 2026-12-23
 repo: rp/repo/all/results/search.json?startDate=2024-11-24&endDate=2026-12-24 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-24&endDate=2026-12-24
