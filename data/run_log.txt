@@ -1,7 +1,7 @@
-2026-12-24T19:07:24Z 14:07 ET mode=open run=51649765571
+2026-12-24T19:37:17Z 14:37 ET mode=open run=51654217254
 error: RuntimeError: cannot compute SPXW 2027-01-22 16:00:00-05:00
 skew_calc failed (1)
-updated: 4308 days 20091102..20261224, MRI 0.6095 (VIX 14.82 SKEW 153.03 CAPE 38.581)
+updated: 4308 days 20091102..20261224, MRI 0.6035 (VIX 14.82 SKEW 152.37 CAPE 38.581)
 no change
 treasury n 2026: csv, last 2026-12-23
 treasury r 2026: csv, last 2026-12-23
