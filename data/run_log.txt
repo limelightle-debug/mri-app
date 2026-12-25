@@ -1,4 +1,4 @@
-2026-12-25T09:07:20Z 04:07 ET mode=closed run=51760278011
+2026-12-25T09:37:18Z 04:37 ET mode=closed run=51764163612
 error: RuntimeError: cannot compute SPXW 2027-01-22 16:00:00-05:00
 skew_calc failed (1)
 updated: 4308 days 20091102..20261224, MRI 0.6035 (VIX 14.82 SKEW 152.37 CAPE 38.581)
