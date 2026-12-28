@@ -1,6 +1,6 @@
-2026-12-28T09:07:18Z 04:07 ET mode=pre run=52262771072
-updated: 4309 days 20091102..20261228, MRI 0.5225 (VIX 17.01 SKEW 149.45 CAPE 38.404)
-no change
+2026-12-28T09:37:19Z 04:37 ET mode=pre run=52267677899
+updated: 4309 days 20091102..20261228, MRI 0.5155 (VIX 17.15 SKEW 149.09 CAPE 38.392)
+breadth: 6 up / 0 down, sum 0.001%, top [['PPG', 'Ppg Industries', 0.81, 0.02, 0.0003]]
 treasury n 2026: csv, last 2026-12-24
 treasury r 2026: csv, last 2026-12-24
 repo: rp/repo/all/results/search.json?startDate=2024-11-28&endDate=2026-12-28 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-28&endDate=2026-12-28
