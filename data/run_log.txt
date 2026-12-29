@@ -1,6 +1,6 @@
-2026-12-29T01:15:57Z 20:15 ET mode=night run=52423651194
+2026-12-29T04:21:09Z 23:21 ET mode=night run=52447960031
 updated: 4309 days 20091102..20261228, MRI 0.6005 (VIX 15.43 SKEW 153.73 CAPE 38.519)
-no change
+breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-28
 treasury r 2026: csv, last 2026-12-28
 repo: rp/repo/all/results/search.json?startDate=2024-11-29&endDate=2026-12-29 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-29&endDate=2026-12-29
