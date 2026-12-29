@@ -1,5 +1,5 @@
-2026-12-29T04:21:09Z 23:21 ET mode=night run=52447960031
-updated: 4309 days 20091102..20261228, MRI 0.6005 (VIX 15.43 SKEW 153.73 CAPE 38.519)
+2026-12-29T08:07:17Z 03:07 ET mode=pre run=52478577556
+updated: 4310 days 20091102..20261229, MRI 0.5886 (VIX 15.528 SKEW 152.59 CAPE 38.528)
 breadth: 0 up / 0 down, sum 0.0%, top []
 treasury n 2026: csv, last 2026-12-28
 treasury r 2026: csv, last 2026-12-28
