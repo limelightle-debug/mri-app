@@ -1,6 +1,6 @@
-2026-12-29T15:41:10Z 10:41 ET mode=open run=52554953996
-updated: 4310 days 20091102..20261229, MRI 0.5894 (VIX 15.67 SKEW 153.38 CAPE 38.432)
-breadth: 139 up / 363 down, sum -0.19%, top [['CSCO', 'Cisco Systems', 1.79, 1.09, 0.0147]]
+2026-12-29T16:07:32Z 11:07 ET mode=open run=52559869432
+updated: 4310 days 20091102..20261229, MRI 0.5917 (VIX 15.63 SKEW 153.59 CAPE 38.419)
+breadth: 144 up / 358 down, sum -0.315%, top [['CSCO', 'Cisco Systems', 1.97, 1.2, 0.0161]]
 treasury n 2026: csv, last 2026-12-28
 treasury r 2026: csv, last 2026-12-28
 repo: rp/repo/all/results/search.json?startDate=2024-11-29&endDate=2026-12-29 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-29&endDate=2026-12-29
