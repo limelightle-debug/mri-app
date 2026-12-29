@@ -1,5 +1,4 @@
-2026-12-29T21:55:34Z 16:55 ET mode=open run=52622140565
-spx: Cboe quote stale, CNBC 7393.4 at 16:36
+2026-12-29T22:07:16Z 17:07 ET mode=open run=52624086079
 updated: 4310 days 20091102..20261229, MRI 0.5759 (VIX 15.55 SKEW 151.76 CAPE 38.387)
 no change
 treasury n 2026: csv, last 2026-12-29
