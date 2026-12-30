@@ -1,6 +1,6 @@
-2026-12-30T21:37:18Z 16:37 ET mode=open run=52845021493
+2026-12-30T22:07:16Z 17:07 ET mode=open run=52849729881
 updated: 4311 days 20091102..20261230, MRI 0.5080 (VIX 16.82 SKEW 148.67 CAPE 38.065)
-breadth: 68 up / 435 down, sum -0.843%, top [['PANW', 'Palo Alto Networks', 3.0, 1.42, 0.0192]]
+no change
 treasury n 2026: csv, last 2026-12-30
 treasury r 2026: csv, last 2026-12-30
 repo: rp/repo/all/results/search.json?startDate=2024-11-30&endDate=2026-12-30 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-11-30&endDate=2026-12-30
