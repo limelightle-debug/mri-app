@@ -1,6 +1,6 @@
-2026-12-31T18:37:22Z 13:37 ET mode=open run=53018311306
-updated: 4312 days 20091102..20261231, MRI 0.4304 (VIX 19.1 SKEW 147.27 CAPE 37.541)
-breadth: 29 up / 474 down, sum -1.241%, top [['FCX', 'Freeport-McMoRan', 12.87, 1.08, 0.0147]]
+2026-12-31T19:07:33Z 14:07 ET mode=open run=53022491111
+updated: 4312 days 20091102..20261231, MRI 0.4465 (VIX 18.72 SKEW 148.04 CAPE 37.564)
+breadth: 33 up / 470 down, sum -1.167%, top [['FCX', 'Freeport-McMoRan', 13.05, 1.09, 0.0149]]
 treasury n 2026: csv, last 2026-12-30
 treasury r 2026: csv, last 2026-12-30
 repo: rp/repo/all/results/search.json?startDate=2024-12-01&endDate=2026-12-31 400 Client Error: Bad Request for url: https://markets.newyorkfed.org/api/rp/repo/all/results/search.json?startDate=2024-12-01&endDate=2026-12-31
