@@ -1,4 +1,4 @@
-2027-01-01T12:37:14Z 07:37 ET mode=closed run=53139427592
+2027-01-01T13:07:16Z 08:07 ET mode=closed run=53142724093
 updated: 4312 days 20091102..20261231, MRI 0.4705 (VIX 17.69 SKEW 148.2 CAPE 37.609)
 no change
 2027: csv: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2027/all?type=daily_treasury_yield_curve&field_tdr_date_value=2027&page&_format=csv; xml: 404 Client Error: Not Found for url: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2027; fred: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
